@@ -293,6 +293,7 @@
 | [1768-merge-strings-alternately](https://github.com/srinureddykarna-maker/LEETCODE-DSA/tree/main/1768-merge-strings-alternately/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/srinureddykarna-maker/LEETCODE-DSA/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [3331-find-subtree-sizes-after-changes](https://github.com/srinureddykarna-maker/LEETCODE-DSA/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
+| [3894-traffic-signal-color](https://github.com/srinureddykarna-maker/LEETCODE-DSA/tree/main/3894-traffic-signal-color/) | Easy |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/srinureddykarna-maker/LEETCODE-DSA/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Design
 | Problem Name | Difficulty |
@@ -458,6 +459,7 @@
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/srinureddykarna-maker/LEETCODE-DSA/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [1929-concatenation-of-array](https://github.com/srinureddykarna-maker/LEETCODE-DSA/tree/main/1929-concatenation-of-array/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/srinureddykarna-maker/LEETCODE-DSA/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [3894-traffic-signal-color](https://github.com/srinureddykarna-maker/LEETCODE-DSA/tree/main/3894-traffic-signal-color/) | Easy |
 ## Bidirectional Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -557,6 +559,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/srinureddykarna-maker/LEETCODE-DSA/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/srinureddykarna-maker/LEETCODE-DSA/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/srinureddykarna-maker/LEETCODE-DSA/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
+| [3894-traffic-signal-color](https://github.com/srinureddykarna-maker/LEETCODE-DSA/tree/main/3894-traffic-signal-color/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
