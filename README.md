@@ -143,6 +143,7 @@
 | [0992-subarrays-with-k-different-integers](https://github.com/srinureddykarna-maker/LEETCODE-DSA/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [1636-sort-array-by-increasing-frequency](https://github.com/srinureddykarna-maker/LEETCODE-DSA/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [1657-determine-if-two-strings-are-close](https://github.com/srinureddykarna-maker/LEETCODE-DSA/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/srinureddykarna-maker/LEETCODE-DSA/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/srinureddykarna-maker/LEETCODE-DSA/tree/main/2385-amount-of-time-for-binary-tree-to-be-infected/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/srinureddykarna-maker/LEETCODE-DSA/tree/main/2747-count-zero-request-servers/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/srinureddykarna-maker/LEETCODE-DSA/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
@@ -292,6 +293,7 @@
 | [0721-accounts-merge](https://github.com/srinureddykarna-maker/LEETCODE-DSA/tree/main/0721-accounts-merge/) | Medium |
 | [1657-determine-if-two-strings-are-close](https://github.com/srinureddykarna-maker/LEETCODE-DSA/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
 | [1768-merge-strings-alternately](https://github.com/srinureddykarna-maker/LEETCODE-DSA/tree/main/1768-merge-strings-alternately/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/srinureddykarna-maker/LEETCODE-DSA/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/srinureddykarna-maker/LEETCODE-DSA/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [3331-find-subtree-sizes-after-changes](https://github.com/srinureddykarna-maker/LEETCODE-DSA/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3894-traffic-signal-color](https://github.com/srinureddykarna-maker/LEETCODE-DSA/tree/main/3894-traffic-signal-color/) | Easy |
